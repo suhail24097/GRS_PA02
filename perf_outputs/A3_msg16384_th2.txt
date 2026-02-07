@@ -1,0 +1,13 @@
+
+ Performance counter stats for './client_A2 127.0.0.1 9002 10 16384 2':
+
+    23,510,455,767      cycles                                                                
+        72,437,463      cache-misses                                                          
+           298,673      context-switches                                                      
+
+      10.003139948 seconds time elapsed
+
+       0.442706000 seconds user
+      11.645747000 seconds sys
+
+

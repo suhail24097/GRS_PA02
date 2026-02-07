@@ -1,0 +1,21 @@
+Connect failed: Connection refused
+Connect failed: Connection refused
+Connect failed: Connection refused
+Connect failed: Connection refused
+Connect failed: Connection refused
+Connect failed: Connection refused
+Connect failed: Connection refused
+Connect failed: Connection refused
+
+ Performance counter stats for './client_A2 127.0.0.1 9001 10 65536 8':
+
+         6,261,287      cycles                                                                
+            59,252      cache-misses                                                          
+                16      context-switches                                                      
+
+       0.001804012 seconds time elapsed
+
+       0.000000000 seconds user
+       0.003144000 seconds sys
+
+
